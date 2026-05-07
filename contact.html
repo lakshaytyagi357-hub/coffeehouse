@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Us | Coffee House</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e5e2dd",
+                        "tertiary-fixed-dim": "#b1cdc1",
+                        "secondary": "#645e53",
+                        "background": "#fcf9f4",
+                        "surface-container-low": "#f6f3ee",
+                        "tertiary-fixed": "#cde9dd",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#d4c3c0",
+                        "on-surface": "#1c1c19",
+                        "inverse-surface": "#31302d",
+                        "on-surface-variant": "#504443",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#072019",
+                        "on-primary-fixed-variant": "#5e3f3b",
+                        "tertiary-container": "#223a32",
+                        "tertiary": "#0c241d",
+                        "surface-bright": "#fcf9f4",
+                        "primary-fixed-dim": "#e8bcb7",
+                        "on-secondary-fixed-variant": "#4c463c",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#2d1512",
+                        "on-secondary-fixed": "#1f1b13",
+                        "primary-fixed": "#ffdad6",
+                        "on-background": "#1c1c19",
+                        "inverse-primary": "#e8bcb7",
+                        "on-tertiary-fixed-variant": "#334c43",
+                        "secondary-container": "#ebe1d3",
+                        "surface-dim": "#dcdad5",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#331917",
+                        "on-tertiary-container": "#8aa499",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#785652",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f0ede9",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#ebe1d3",
+                        "surface": "#fcf9f4",
+                        "secondary-fixed-dim": "#cec5b8",
+                        "surface-container-high": "#ebe8e3",
+                        "surface-container-highest": "#e5e2dd",
+                        "primary-container": "#4b2e2b",
+                        "on-primary-container": "#be9590",
+                        "on-secondary-container": "#6a6459",
+                        "outline": "#827472",
+                        "inverse-on-surface": "#f3f0eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.625rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        .font-serif {
+            font-family: 'Noto Serif', serif;
+        }
+
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-surface text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopNavBar (Updated to match SCREEN_14) -->
+    <nav
+        class="sticky top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-[#1a1412]/80 backdrop-blur-md shadow-[0_40px_40px_-15px_rgba(75,46,43,0.04)]">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+            <div
+                class="text-2xl font-bold tracking-tighter text-[#331917] dark:text-[#fcf9f4] font-['Noto_Serif'] cursor-pointer transition-all active:scale-95 flex items-center gap-3">
+                <img alt="Coffee House Logo" class="h-10 w-auto object-contain"
+                    src="coffeeimages/coffee house logo.png" />
+                Coffee House
+            </div>
+            <div class="hidden md:flex items-center gap-10 font-['Noto_Serif'] text-sm tracking-wide uppercase">
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="index.html">Home</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="aboutus.html">About</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="menu.html">Menu</a>
+                <a class="text-[#331917] dark:text-[#fcf9f4] border-b border-[#331917] dark:border-[#fcf9f4] pb-1 cursor-pointer transition-all active:scale-95"
+                    href="#contact">Contact</a>
+            </div>
+            <div class="flex items-center gap-4 text-[#331917] dark:text-[#f6f3ee]">
+                <button
+                    class="material-symbols-outlined cursor-pointer transition-all active:scale-95 hover:opacity-80">shopping_bag</button>
+                <button
+                    class="md:hidden material-symbols-outlined cursor-pointer transition-all active:scale-95">menu</button>
+            </div>
+        </div>
+    </nav>
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <header class="max-w-screen-2xl mx-auto px-8 pt-16 pb-12 md:pt-24 md:pb-20 text-center">
+            <span class="text-primary font-label text-xs uppercase tracking-[0.3em] mb-4 block">Connections</span>
+            <h1 class="text-4xl md:text-6xl font-headline tracking-tighter text-primary leading-tight">Visit Our
+                Sanctuary</h1>
+            <p class="mt-6 text-on-surface-variant max-w-xl mx-auto font-body text-lg leading-relaxed opacity-80">
+                Experience the art of the slow pour in our New York roastery, or reach out to our curators for bespoke
+                bean selections.
+            </p>
+        </header>
+        <!-- Main Content Section -->
+        <section class="max-w-screen-2xl mx-auto px-8 pb-24" id="contact">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32 items-start">
+                <!-- Left Column: Details -->
+                <div class="space-y-16">
+                    <div class="space-y-12">
+                        <div class="group">
+                            <h2 class="text-primary text-2xl font-headline mb-4">The Roastery</h2>
+                            <p class="text-on-surface font-body text-lg leading-relaxed">
+                                42 Editorial Avenue, Suite 101<br />
+                                Roastery District, NY 10012
+                            </p>
+                        </div>
+                        <div class="group">
+                            <h2 class="text-primary text-2xl font-headline mb-4">Savoring Hours</h2>
+                            <ul class="text-on-surface font-body text-lg space-y-2 opacity-90">
+                                <li class="flex justify-between border-b border-outline-variant/20 pb-2">
+                                    <span>Mon - Fri</span>
+                                    <span class="text-primary font-semibold">7am - 8pm</span>
+                                </li>
+                                <li class="flex justify-between border-b border-outline-variant/20 pb-2">
+                                    <span>Sat - Sun</span>
+                                    <span class="text-primary font-semibold">8am - 9pm</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="group">
+                            <h2 class="text-primary text-2xl font-headline mb-4">Contact Directly</h2>
+                            <p class="text-on-surface font-body text-lg leading-relaxed mb-1">hello@coffeehouse.com</p>
+                            <p class="text-on-surface font-body text-lg leading-relaxed">+1 (212) 555-0198</p>
+                        </div>
+                    </div>
+                    <!-- Minimalist Map Placeholder -->
+                    <div
+                        class="relative w-full aspect-[16/10] bg-surface-container-low rounded-lg overflow-hidden group">
+                        <img alt="Stylized minimalist map"
+                            class="w-full h-full object-cover grayscale opacity-40 mix-blend-multiply group-hover:scale-105 transition-transform duration-700"
+                            data-alt="A minimalist overhead view of a clean urban street layout in soft beige and sepia tones with elegant typography"
+                            data-location="New York"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwBz7Ow648sHgveCUdguoHKOmB2Wkbr_WUEnytKrdo8TopMV3U2AlMN9EtLFqcITIIemhBDeZQzyrM7oSsZZ-VaJ6orGS0gntHuSOg80W3ZVuL9Aux-doL3x3NSc9FFnsT6O5lN3n_-wyHN40riPV-SPsILBAH4GJ-wm7qe7ZmD2XBVjRvfaOXcGeOa3j1dknz8C2h94RLZlB-2pw4SZOHWJVuev6_iHGmwZcUAxyPhY6WGAapXMw_RbNRPauohmA35ermeVuyjMv_" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div
+                                class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center backdrop-blur-sm border border-primary/20">
+                                <div class="w-3 h-3 rounded-full bg-primary shadow-lg shadow-primary/40"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Column: Contact Form -->
+                <div class="bg-surface-container-low p-8 md:p-12 rounded-lg">
+                    <h2 class="text-3xl font-headline text-primary mb-8">Send an Inquiry</h2>
+                    <form class="space-y-10">
+                        <div class="relative">
+                            <input
+                                class="w-full bg-transparent border-0 border-b border-outline-variant/40 px-0 py-3 focus:ring-0 focus:border-primary transition-colors peer font-body text-lg placeholder-transparent"
+                                id="name" name="name" placeholder="Your Name" required="" type="text" />
+                            <label
+                                class="absolute left-0 -top-4 text-xs uppercase tracking-widest text-primary/60 transition-all peer-placeholder-shown:text-lg peer-placeholder-shown:top-3 peer-placeholder-shown:text-on-surface-variant peer-focus:-top-4 peer-focus:text-primary/60 peer-focus:text-xs"
+                                for="name">
+                                Your Name
+                            </label>
+                        </div>
+                        <div class="relative">
+                            <input
+                                class="w-full bg-transparent border-0 border-b border-outline-variant/40 px-0 py-3 focus:ring-0 focus:border-primary transition-colors peer font-body text-lg placeholder-transparent"
+                                id="email" name="email" placeholder="Email Address" required="" type="email" />
+                            <label
+                                class="absolute left-0 -top-4 text-xs uppercase tracking-widest text-primary/60 transition-all peer-placeholder-shown:text-lg peer-placeholder-shown:top-3 peer-placeholder-shown:text-on-surface-variant peer-focus:-top-4 peer-focus:text-primary/60 peer-focus:text-xs"
+                                for="email">
+                                Email Address
+                            </label>
+                        </div>
+                        <div class="relative">
+                            <textarea
+                                class="w-full bg-transparent border-0 border-b border-outline-variant/40 px-0 py-3 focus:ring-0 focus:border-primary transition-colors peer font-body text-lg placeholder-transparent resize-none"
+                                id="message" name="message" placeholder="Inquiry" required="" rows="4"></textarea>
+                            <label
+                                class="absolute left-0 -top-4 text-xs uppercase tracking-widest text-primary/60 transition-all peer-placeholder-shown:text-lg peer-placeholder-shown:top-3 peer-placeholder-shown:text-on-surface-variant peer-focus:-top-4 peer-focus:text-primary/60 peer-focus:text-xs"
+                                for="message">
+                                Inquiry
+                            </label>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-on-primary py-5 rounded-lg font-label uppercase tracking-[0.2em] text-sm font-semibold shadow-xl shadow-primary/10 hover:bg-primary-container transition-all duration-300 active:scale-[0.98]"
+                            type="submit">
+                            Send Message
+                        </button>
+                    </form>
+                    <div class="mt-12 pt-12 border-t border-outline-variant/20">
+                        <div class="flex items-center gap-6">
+                            <span class="text-xs uppercase tracking-widest text-on-surface-variant/60">Follow the
+                                Journey</span>
+                            <div class="flex gap-4">
+                                <a class="text-primary hover:opacity-60 transition-opacity" href="#"><span
+                                        class="material-symbols-outlined" data-icon="share">share</span></a>
+                                <a class="text-primary hover:opacity-60 transition-opacity" href="#"><span
+                                        class="material-symbols-outlined" data-icon="camera">camera</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter / Secondary CTA Section -->
+        <section class="w-full bg-primary py-24 px-8 overflow-hidden relative">
+            <div class="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none">
+                <img alt="Coffee beans texture" class="w-full h-full object-cover"
+                    data-alt="Macro close-up of dark roasted coffee beans with rich oil sheen and dramatic shadows"
+                    src="images/Iced Latte.jpg" />
+            </div>
+            <div class="max-w-screen-2xl mx-auto relative z-10">
+                <div class="md:w-1/2">
+                    <h2 class="text-on-primary text-3xl md:text-4xl font-headline mb-6">Stay informed of our next
+                        harvest</h2>
+                    <div class="flex flex-col sm:flex-row gap-4 max-w-md">
+                        <input
+                            class="flex-grow bg-white/10 border border-white/20 text-on-primary placeholder:text-white/40 px-6 py-4 focus:ring-0 focus:border-white/40 transition-all rounded-lg font-body"
+                            placeholder="Your email for the journal" type="email" />
+                        <button
+                            class="bg-surface text-primary px-8 py-4 rounded-lg font-label uppercase tracking-widest text-xs font-bold hover:bg-white transition-colors">
+                            Join
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer (Updated to match SCREEN_14) -->
+    <footer class="bg-[#f6f3ee] dark:bg-[#14100e] w-full py-12 px-6 mt-auto">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto text-center md:text-left">
+            <div class="text-lg font-serif italic text-[#331917] dark:text-[#fcf9f4]">
+                Coffee House
+            </div>
+            <div class="text-[#4b2e2b] dark:text-[#ebe1d3] font-['Manrope'] text-xs tracking-[0.1em] uppercase">
+                © 2024 Coffee House. The Sensory Editorial.
+            </div>
+            <div class="flex gap-8 font-['Manrope'] text-xs tracking-[0.1em] uppercase">
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Instagram</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Journal</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

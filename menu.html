@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Curated Roast | Menu</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#334c43",
+                        "tertiary-container": "#223a32",
+                        "on-primary-fixed-variant": "#5e3f3b",
+                        "surface-container-high": "#ebe8e3",
+                        "on-secondary-fixed": "#1f1b13",
+                        "primary-fixed": "#ffdad6",
+                        "primary-container": "#4b2e2b",
+                        "tertiary-fixed": "#cde9dd",
+                        "primary": "#331917",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#fcf9f4",
+                        "on-primary-fixed": "#2d1512",
+                        "on-secondary-container": "#6a6459",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#0c241d",
+                        "secondary-fixed-dim": "#cec5b8",
+                        "surface-variant": "#e5e2dd",
+                        "inverse-on-surface": "#f3f0eb",
+                        "on-tertiary-fixed": "#072019",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ebe1d3",
+                        "tertiary-fixed-dim": "#b1cdc1",
+                        "on-primary-container": "#be9590",
+                        "surface-dim": "#dcdad5",
+                        "on-surface": "#1c1c19",
+                        "surface": "#fcf9f4",
+                        "on-surface-variant": "#504443",
+                        "primary-fixed-dim": "#e8bcb7",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#645e53",
+                        "on-secondary-fixed-variant": "#4c463c",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f6f3ee",
+                        "inverse-primary": "#e8bcb7",
+                        "surface-container-highest": "#e5e2dd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#785652",
+                        "outline": "#827472",
+                        "on-background": "#1c1c19",
+                        "background": "#fcf9f4",
+                        "outline-variant": "#d4c3c0",
+                        "on-tertiary-container": "#8aa499",
+                        "surface-container": "#f0ede9",
+                        "secondary-container": "#ebe1d3",
+                        "inverse-surface": "#31302d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.625rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-shadow {
+            box-shadow: 0 20px 40px -10px rgba(75, 46, 43, 0.04);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary flex flex-col min-h-screen">
+    <!-- TopNavBar -->
+    <nav
+        class="sticky top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-[#1a1412]/80 backdrop-blur-md shadow-[0_40px_40px_-15px_rgba(75,46,43,0.04)]">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+            <div
+                class="text-2xl font-bold tracking-tighter text-[#331917] dark:text-[#fcf9f4] font-['Noto_Serif'] cursor-pointer transition-all active:scale-95 flex items-center gap-3">
+                <img alt="Coffee House Logo" class="h-10 w-auto object-contain" src="coffeeimages/coffee house logo.png" />
+                Coffee House
+            </div>
+            <div class="hidden md:flex items-center gap-10 font-['Noto_Serif'] text-sm tracking-wide uppercase">
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="index.html">Home</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="aboutus.html">About</a>
+                <a class="text-[#331917] dark:text-[#fcf9f4] border-b border-[#331917] dark:border-[#fcf9f4] pb-1 cursor-pointer transition-all active:scale-95"
+                    href="#">Menu</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="contact.html">Contact</a>
+            </div>
+            <div class="flex items-center gap-4 text-[#331917] dark:text-[#f6f3ee]">
+                <button
+                    class="material-symbols-outlined cursor-pointer transition-all active:scale-95 hover:opacity-80">shopping_bag</button>
+                <button
+                    class="md:hidden material-symbols-outlined cursor-pointer transition-all active:scale-95">menu</button>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-12 pb-24 flex-grow">
+        <!-- Hero Section -->
+        <section class="max-w-7xl mx-auto px-8 text-center mb-20">
+            <span
+                class="inline-block label-md uppercase tracking-[0.3em] text-on-primary-container mb-4 font-label">Artisan
+                Experience</span>
+            <h1 class="text-5xl md:text-7xl font-headline text-primary mb-6 tracking-tight">Signature Coffee</h1>
+            <p class="text-lg text-on-surface-variant max-w-2xl mx-auto font-light leading-relaxed">
+                Handcrafted blends made with passion. Each cup is a curated journey through the finest single-origin
+                beans and artisanal roasting techniques.
+            </p>
+        </section>
+        <!-- Bento Grid Menu -->
+        <section class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Espresso -->
+                <div
+                    class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden">
+                        <img alt="Espresso"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Close-up of a rich dark espresso with thick crema in a ceramic cup, warm morning sunlight, moody shadows"
+                            src="coffeeimages/cup.png" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="text-2xl font-headline text-primary">Espresso</h3>
+                            <span class="text-on-primary-container font-medium">$4.50</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-6">A concentrated burst of our
+                            signature obsidian roast with a velvety crema.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Nutty</span>
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Dark
+                                Roast</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cappuccino -->
+                <div
+                    class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden">
+                        <img alt="Cappuccino"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="A perfect cappuccino with artistic latte art heart on thick foam, steam rising, soft neutral background"
+                            src="coffeeimages/cup2.png" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="text-2xl font-headline text-primary">Cappuccino</h3>
+                            <span class="text-on-primary-container font-medium">$5.50</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Equal parts espresso, steamed
+                            milk, and airy foam for a balanced morning ritual.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Creamy</span>
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Classic</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Latte -->
+                <div
+                    class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden">
+                        <img alt="Latte"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Tall glass of caffe latte showing beautiful layers of milk and coffee, minimalist wooden table setting"
+                            src="coffeeimages/cup3.png" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="text-2xl font-headline text-primary">Latte</h3>
+                            <span class="text-on-primary-container font-medium">$6.00</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Smooth micro-foam poured over a
+                            double shot of our finest beans.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Silky</span>
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Mellow</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mocha -->
+                <div
+                    class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden">
+                        <img alt="Mocha"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Gourmet mocha coffee with chocolate shavings on top, dark ceramic mug, cozy bakery atmosphere"
+                            src="coffeeimages/Mocha Noir.jpg" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="text-2xl font-headline text-primary">Mocha</h3>
+                            <span class="text-on-primary-container font-medium">$6.50</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-6">A decadent fusion of artisanal
+                            chocolate and rich espresso.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Sweet</span>
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Indulgent</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Macchiato -->
+                <div
+                    class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden">
+                        <img alt="Macchiato"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Traditional espresso macchiato with a small dollop of foam, rustic dark table background, artistic composition"
+                            src="coffeeimages/cup4.png" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="text-2xl font-headline text-primary">Macchiato</h3>
+                            <span class="text-on-primary-container font-medium">$4.75</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Bold espresso "marked" with a
+                            touch of creamy milk foam.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Bold</span>
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Intense</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cold Brew -->
+                <div
+                    class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                    <div class="h-80 overflow-hidden">
+                        <img alt="Cold Brew"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Glass of cold brew coffee with large ice cubes, condensation on glass, summer sunlight through window"
+                            src="coffeeimages/Kyoto Cold Brew.jpg" />
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="text-2xl font-headline text-primary">Cold Brew</h3>
+                            <span class="text-on-primary-container font-medium">$5.25</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Slow-steeped for 18 hours for an
+                            exceptionally smooth, low-acid finish.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Crisp</span>
+                            <span
+                                class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Refreshing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- hidden-->
+        <main class="pt-12 pb-24 flex-grow">
+
+            <!-- Coffee Cards Section (already you have this) -->
+            <section class="max-w-7xl mx-auto px-8">
+                <!-- your grid cards here -->
+            </section>
+
+            <section id="fullMenu" class="hidden max-w-7xl mx-auto px-8 mt-10">
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                    <!-- ✅ PASTE YOUR CARD HERE -->
+
+                    <!-- Example (you replace with your real one) -->
+                    <!--cardhidden 1-->
+                    <div
+                        class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                        <div class="h-80 overflow-hidden">
+                            <img alt="Cold Brew"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Glass of cold brew coffee with large ice cubes, condensation on glass, summer sunlight through window"
+                                src="coffeeimages/Iced Latte.jpg" />
+                        </div>
+                        <div class="p-8">
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h3 class="text-2xl font-headline text-primary">Iced Latte</h3>
+                                <span class="text-on-primary-container font-medium">$8.95</span>
+                            </div>
+                            <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Chilled milk and espresso served over ice.</p>
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Crisp</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Refreshing</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--cardhidden2-->
+                   
+                    <div
+                        class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                        <div class="h-80 overflow-hidden">
+                            <img alt="Cold Brew"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Glass of cold brew coffee with large ice cubes, condensation on glass, summer sunlight through window"
+                                src="coffeeimages/Double Espresso.jpg" />
+                        </div>
+                        <div class="p-8">
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h3 class="text-2xl font-headline text-primary">Flat White</h3>
+                                <span class="text-on-primary-container font-medium">$7.25</span>
+                            </div>
+                            <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Velvety smooth coffee with fine microfoam.</p>
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Crisp</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Refreshing</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--cardhidden3-->
+                   
+                    <div
+                        class="group bg-surface-container-low rounded-lg overflow-hidden editorial-shadow transition-all duration-500 hover:-translate-y-2">
+                        <div class="h-80 overflow-hidden">
+                            <img alt="Cold Brew"
+                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Glass of cold brew coffee with large ice cubes, condensation on glass, summer sunlight through window"
+                                src="coffeeimages/Frappe.jpg" />
+                        </div>
+                        <div class="p-8">
+                            <div class="flex justify-between items-baseline mb-2">
+                                <h3 class="text-2xl font-headline text-primary">Frappe</h3>
+                                <span class="text-on-primary-container font-medium">$4.95</span>
+                            </div>
+                            <p class="text-sm text-on-surface-variant leading-relaxed mb-6">Blended iced coffee topped with creamy foam.</p>
+                            <div class="flex gap-2">
+                                <span
+                                    class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Crisp</span>
+                                <span
+                                    class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] uppercase tracking-widest rounded-full">Refreshing</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </section>
+
+            <!-- ✅ BUTTON (you already have, just add id) -->
+            <section class="max-w-7xl mx-auto px-8 mt-24 text-center">
+                <button id="menuBtn" class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold">
+                    View Full Menu
+                </button>
+            </section>
+
+        </main>
+
+
+
+
+        </section>
+        <!-- Aesthetic Interlude Section -->
+        <section class="mt-32 max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-12 items-center">
+            <div class="w-full md:w-1/2">
+                <img alt="Brewing process" class="rounded-xl w-full h-[500px] object-cover editorial-shadow"
+                    data-alt="Overhead shot of coffee beans being roasted and poured, dynamic movement, warm amber tones and rich textures"
+                    src="coffeeimages/machine.png" />
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <span class="label-md uppercase tracking-[0.2em] text-on-tertiary-container font-semibold">The
+                    Process</span>
+                <h2 class="text-4xl md:text-5xl font-headline text-primary leading-tight">Roasting with Intention</h2>
+                <p class="text-on-surface-variant font-light leading-relaxed">
+                    Our beans are sourced from sustainable farms that prioritize biodiversity and fair labor. We roast
+                    in small batches to preserve the unique floral and fruity notes inherent in the soil of each origin.
+                </p>
+                <div class="pt-4">
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="material-symbols-outlined text-tertiary"
+                            data-icon="temp_preferences_custom">temp_preferences_custom</span>
+                        <span class="text-sm font-medium">Precision Temperature Control</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-tertiary" data-icon="eco">eco</span>
+                        <span class="text-sm font-medium">100% Ethically Sourced</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#f6f3ee] dark:bg-[#14100e] w-full py-12 px-6 mt-auto">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto text-center md:text-left">
+            <div class="text-lg font-serif italic text-[#331917] dark:text-[#fcf9f4]">
+                Coffee House
+            </div>
+            <div class="text-[#4b2e2b] dark:text-[#ebe1d3] font-['Manrope'] text-xs tracking-[0.1em] uppercase">
+                © 2024 Coffee House. The Sensory Editorial.
+            </div>
+            <div class="flex gap-8 font-['Manrope'] text-xs tracking-[0.1em] uppercase">
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Instagram</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Journal</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const btn = document.getElementById("menuBtn");
+        const menu = document.getElementById("fullMenu");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+
+            if (menu.classList.contains("hidden")) {
+                btn.innerText = "View Full Menu";
+            } else {
+                btn.innerText = "Hide Menu";
+            }
+        });
+    </script>
+
+</body>
+
+
+</html>

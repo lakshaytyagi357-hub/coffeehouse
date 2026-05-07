@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#1c1c19",
+                        "inverse-primary": "#e8bcb7",
+                        "secondary": "#645e53",
+                        "on-tertiary-fixed-variant": "#334c43",
+                        "surface-variant": "#e5e2dd",
+                        "surface-dim": "#dcdad5",
+                        "outline": "#827472",
+                        "on-primary-container": "#be9590",
+                        "surface-container-low": "#f6f3ee",
+                        "surface-bright": "#fcf9f4",
+                        "inverse-on-surface": "#f3f0eb",
+                        "on-secondary-fixed-variant": "#4c463c",
+                        "surface-container": "#f0ede9",
+                        "on-primary": "#ffffff",
+                        "background": "#fcf9f4",
+                        "surface": "#fcf9f4",
+                        "on-tertiary-container": "#8aa499",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#cec5b8",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#b1cdc1",
+                        "on-secondary-fixed": "#1f1b13",
+                        "surface-tint": "#785652",
+                        "secondary-fixed": "#ebe1d3",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1c1c19",
+                        "tertiary-fixed": "#cde9dd",
+                        "secondary-container": "#ebe1d3",
+                        "inverse-surface": "#31302d",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#223a32",
+                        "on-tertiary-fixed": "#072019",
+                        "on-surface-variant": "#504443",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-secondary-container": "#6a6459",
+                        "on-primary-fixed": "#2d1512",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffdad6",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#5e3f3b",
+                        "primary-fixed-dim": "#e8bcb7",
+                        "primary-container": "#4b2e2b",
+                        "tertiary": "#0c241d",
+                        "surface-container-high": "#ebe8e3",
+                        "primary": "#331917",
+                        "outline-variant": "#d4c3c0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #fcf9f4;
+        }
+
+        h1,
+        h2,
+        h3,
+        .font-serif {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopNavBar (Updated to match Home Page) -->
+    <nav
+        class="sticky top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-[#1a1412]/80 backdrop-blur-md shadow-[0_40px_40px_-15px_rgba(75,46,43,0.04)]">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+            <div
+                class="text-2xl font-bold tracking-tighter text-[#331917] dark:text-[#fcf9f4] font-['Noto_Serif'] cursor-pointer transition-all active:scale-95 flex items-center gap-3">
+                <img alt="Coffee House Logo" class="h-10 w-auto object-contain"
+                    src="coffeeimages/coffee house logo.png" />
+                Coffee House
+            </div>
+            <div class="hidden md:flex items-center gap-10 font-['Noto_Serif'] text-sm tracking-wide uppercase">
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="index.html">Home</a>
+                <a class="text-[#331917] dark:text-[#fcf9f4] border-b border-[#331917] dark:border-[#fcf9f4] pb-1 cursor-pointer transition-all active:scale-95"
+                    href="#">About</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="menu.html">Menu</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors cursor-pointer transition-all active:scale-95"
+                    href="contact.html">Contact</a>
+            </div>
+            <div class="flex items-center gap-4 text-[#331917] dark:text-[#f6f3ee]">
+                <button
+                    class="material-symbols-outlined cursor-pointer transition-all active:scale-95 hover:opacity-80">shopping_bag</button>
+                <button
+                    class="md:hidden material-symbols-outlined cursor-pointer transition-all active:scale-95">menu</button>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-12 pb-24">
+        <!-- Hero Section / Header -->
+        <section class="max-w-screen-2xl mx-auto px-8 md:px-12 mb-20">
+            <div class="flex flex-col gap-4">
+                <span class="text-primary font-body uppercase tracking-[0.3em] text-xs font-semibold">Our
+                    Philosophy</span>
+                <h1 class="text-5xl md:text-7xl text-on-surface font-headline leading-[1.1] max-w-3xl">Our Story</h1>
+            </div>
+        </section>
+        <!-- Main Content 2-Column Layout -->
+        <section
+            class="max-w-screen-2xl mx-auto px-8 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+            <!-- Left Column: Content -->
+            <div class="flex flex-col gap-10">
+                <div class="space-y-6">
+                    <p class="text-on-surface-variant text-xl leading-relaxed font-light">
+                        Founded on the quiet corner of an old cobblestone street, Coffee House began with a single,
+                        simple ambition: to honor the bean. We believe that coffee is more than a morning ritual; it is
+                        a meticulous craft, a bridge between cultures, and a celebration of the earth’s finest yields.
+                    </p>
+                    <p class="text-on-surface-variant text-lg leading-relaxed">
+                        Our journey takes us from the high-altitude volcanic soils of Ethiopia to the mist-covered peaks
+                        of Colombia. We partner directly with small-batch farmers who share our reverence for
+                        sustainability and heritage. Each harvest is hand-selected, ensuring only the most vibrant and
+                        complex flavor profiles reach our roasting room.
+                    </p>
+                    <p class="text-on-surface-variant text-lg leading-relaxed">
+                        The alchemy happens in small batches. We roast with intuition, listening for the 'first crack'
+                        that signals the peak of aromatic potential. This is the heart of Coffee House—a relentless
+                        pursuit of the perfect cup, served in a space designed for slow living and meaningful
+                        connection.
+                    </p>
+                </div>
+                <div class="pt-6">
+                    <blockquote class="border-l-2 border-primary-fixed-dim pl-8 py-2">
+                        <p class="font-headline italic text-3xl md:text-4xl text-primary leading-tight">
+                            "Crafted with Passion, Served with Love"
+                        </p>
+                    </blockquote>
+                </div>
+                <div class="flex items-center gap-8 pt-4">
+                    <div class="flex flex-col">
+                        <span class="text-primary font-bold text-2xl font-headline">15+</span>
+                        <span class="text-on-surface-variant text-xs uppercase tracking-widest">Global Origins</span>
+                    </div>
+                    <div class="w-px h-12 bg-outline-variant/30"></div>
+                    <div class="flex flex-col">
+                        <span class="text-primary font-bold text-2xl font-headline">2012</span>
+                        <span class="text-on-surface-variant text-xs uppercase tracking-widest">Established</span>
+                    </div>
+                    <div class="w-px h-12 bg-outline-variant/30"></div>
+                    <div class="flex flex-col">
+                        <span class="text-primary font-bold text-2xl font-headline">100%</span>
+                        <span class="text-on-surface-variant text-xs uppercase tracking-widest">Ethical Sourcing</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Column: Image -->
+            <div class="relative group">
+                <div class="absolute -inset-4 bg-secondary-fixed/30 rounded-[2rem] -rotate-2 z-0"></div>
+                <div
+                    class="relative z-10 overflow-hidden rounded-xl shadow-[0_40px_80px_-20px_rgba(51,25,23,0.15)] aspect-[4/5]">
+                    <img alt="Artisan Barista Preparing Coffee"
+                        class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105"
+                        data-alt="close-up of an artisan barista pouring milk into a ceramic cup with a warm latte art focus in a cozy sunlit cafe"
+                        src="coffeeimages/men.png" />
+                </div>
+                <!-- Floating Detail Card -->
+                <div
+                    class="absolute -bottom-8 -left-8 md:-left-12 bg-surface-bright/95 backdrop-blur-md p-8 rounded-xl shadow-xl z-20 max-w-xs hidden md:block">
+                    <span class="material-symbols-outlined text-primary mb-4"
+                        data-icon="temp_preferences_custom">temp_preferences_custom</span>
+                    <h4 class="font-headline text-xl text-primary mb-2">The Golden Ratio</h4>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Every brew is measured to the gram and timed to the second, ensuring the perfect extraction of
+                        oils and aromas.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Values Bento Grid -->
+        <section class="max-w-screen-2xl mx-auto px-8 md:px-12 mt-40">
+            <div class="mb-12">
+                <h2 class="text-4xl font-headline text-on-surface">The Pillars of Our Craft</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div
+                    class="bg-surface-container-low p-10 rounded-xl flex flex-col gap-6 hover:bg-surface-container-highest transition-colors duration-500">
+                    <span class="material-symbols-outlined text-3xl text-primary" data-icon="eco">eco</span>
+                    <h3 class="text-2xl font-headline">Conscious Sourcing</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Supporting regenerative agriculture and paying
+                        premiums above fair-trade to ensure a future for our farmers.</p>
+                </div>
+                <div class="bg-primary p-10 rounded-xl flex flex-col gap-6 text-on-primary">
+                    <span class="material-symbols-outlined text-3xl text-tertiary-fixed"
+                        data-icon="fire_drills">fire_extinguisher</span>
+                    <h3 class="text-2xl font-headline">Precision Roasting</h3>
+                    <p class="text-on-primary/80 leading-relaxed">Utilizing state-of-the-art sensory technology paired
+                        with a decade of roasting intuition.</p>
+                </div>
+                <div
+                    class="bg-surface-container-low p-10 rounded-xl flex flex-col gap-6 hover:bg-surface-container-highest transition-colors duration-500">
+                    <span class="material-symbols-outlined text-3xl text-primary"
+                        data-icon="local_cafe">local_cafe</span>
+                    <h3 class="text-2xl font-headline">The Perfect Pour</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Whether it’s a pour-over or a double espresso,
+                        every drink is a testament to our barista’s mastery.</p>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="max-w-screen-2xl mx-auto px-8 md:px-12 mt-40 mb-12">
+            <div class="bg-secondary-container rounded-xl overflow-hidden flex flex-col md:flex-row items-center">
+                <div class="w-full md:w-1/2 p-12 md:p-20">
+                    <h2 class="text-4xl md:text-5xl font-headline text-primary mb-6">Experience the Roast</h2>
+                    <p class="text-on-secondary-container text-lg mb-10 leading-relaxed">
+                        Visit our flagship house or order our seasonal collections delivered directly to your doorstep.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button
+                            class="bg-primary text-on-primary px-8 py-4 rounded-full font-bold shadow-lg hover:opacity-90 transition-opacity">
+                            Shop Collections
+                        </button>
+                        <button
+                            class="border border-primary text-primary px-8 py-4 rounded-full font-bold hover:bg-primary/5 transition-colors">
+                            Find a Cafe
+                        </button>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 h-80 md:h-auto self-stretch">
+                    <img alt="Modern Minimalist Cafe" class="w-full h-full object-cover"
+                        data-alt="modern minimalist cafe interior with wooden furniture, clean white walls, and soft natural sunlight streaming through large windows"
+                        src="coffeeimages/table.png" />
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer (Updated to match Home Page) -->
+    <footer class="bg-[#f6f3ee] dark:bg-[#14100e] w-full py-12 px-6 mt-auto">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto text-center md:text-left">
+            <div class="text-lg font-serif italic text-[#331917] dark:text-[#fcf9f4]">
+                Coffee House
+            </div>
+            <div class="text-[#4b2e2b] dark:text-[#ebe1d3] font-['Manrope'] text-xs tracking-[0.1em] uppercase">
+                © 2024 Coffee House. The Sensory Editorial.
+            </div>
+            <div class="flex gap-8 font-['Manrope'] text-xs tracking-[0.1em] uppercase">
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Instagram</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Journal</a>
+                <a class="text-[#6a6459] dark:text-[#a8a29e] hover:text-[#331917] dark:hover:text-[#fcf9f4] transition-colors ease-in-out duration-200"
+                    href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
